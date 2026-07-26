@@ -1,0 +1,15 @@
+# INSTALLATION INSTRUCTIONS
+
+1. System Requirements:
+   Java Development Kit (JDK): Version 17 or higher
+   Apache Maven: Latest stable version
+
+2. Building the Application:
+    a. Navigate to the project root directory (containing pom.xml) with a terminal
+    b. Execute:
+       mvn package
+
+3. Launching the Application:
+   a. From the project root, execute:
+      mvn exec:java -Dexec.mainClass="com.editor.Main"
+   b. The application window should appear immediately after successful execution
